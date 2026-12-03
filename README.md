@@ -23,7 +23,3 @@ Proyecto final de Programacion Orientada a Objetos (UPS): juego de Buscaminas en
 2. Ejecuta `src/controlador/Main.java` como Java Application.
 3. Para correr las pruebas, hacer clic derecho en `src/test/TableroTest.java` -> Run As -> JUnit Test.
 
-### En consola
-1. Desde la carpeta del proyecto, compila:
-   ```bash
-   javac -d bin src/excepciones/*.java src/modelo/*.java src/vista/*.java src/controlador/*.java
